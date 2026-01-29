@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg,
+    #f6e6ff,
+    #e6f0ff,
+    #ffeef7,
+    #fdf1e6
+  );
+  min-height: 100vh;
+  color: #444;
+}
+
+/* HEADER */
+header {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(10px);
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+header img {
+  height: 50px;
+}
+
+header h1 {
+  font-size: 26px;
+  color: #b76fd6;
+  margin: 0;
+}
+
+/* CONTENIDO */
+.container {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.btn {
+  background: #d36fd6;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #b85fc0;
+}
+
+.btn-edit {
+  background: #7aa7ff;
+}
+
+.btn-delete {
+  background: #ff7a9e;
+}
+
+/* TABLA */
+table {
+  width: 100%;
+  background: rgba(255,255,255,0.9);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+th {
+  background: #f1d9ff;
+  padding: 12px;
+  color: #555;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #faf6ff;
+}
+
+/* FORMULARIOS */
+form {
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 25px;
+  max-width: 400px;
+  margin: auto;
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+}
+
+button {
+  background: #d36fd6;
+  color: white;
+  border: none;
+}
